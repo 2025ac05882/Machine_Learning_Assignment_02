@@ -53,19 +53,6 @@ The dataset contains data from direct marketing campaigns of a Portuguese bankin
 17. **y** (binary): Has the client subscribed a term deposit?
     - Values: "yes", "no"
 
-## c. GitHub Repository Link
-
-**GitHub Repository**: https://github.com/2025ac05882/Machine_Learning_Assignment_02
-
-The repository contains all required files including:
-- Dataset (Bank-Data.csv)
-- ML models implementation (ml_models.py and ml_models.ipynb)
-- Streamlit web application (app.py and app.ipynb)
-- Requirements file (requirements.txt)
-- Documentation (README.md)
-- Model comparison results (model_results.csv)
-
-## d. Models Used
 
 ### Model Comparison Table
 
